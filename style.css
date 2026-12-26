@@ -1,0 +1,149 @@
+@import url('https://fonts.googleapis.com/css?family=Montserrat:400,600&display=swap');
+
+:root {
+  --border-color: #144fc6;
+  --fill-color: #6ab3f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #3494e4;
+  color: #fff;
+  font-family: 'Montserrat', sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  margin: 10px 0 0;
+}
+
+h3 {
+  font-weight: 400;
+  margin: 10px 0;
+}
+
+.cup {
+  background-color: #fff;
+  border: 4px solid var(--border-color);
+  color: var(--border-color);
+  border-radius: 0 0 40px 40px;
+  height: 330px;
+  width: 150px;
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.cup.cup-small {
+  height: 95px;
+  width: 50px;
+  border-radius: 0 0 15px 15px;
+  background-color: rgba(255, 255, 255, 0.9);
+  cursor: pointer;
+  font-size: 14px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin: 5px;
+  transition: 0.3s ease;
+}
+
+.cup.cup-small.full {
+  background-color: var(--fill-color);
+  color: #fff;
+}
+
+.cups {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  width: 280px;
+}
+
+.remained {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex: 1;
+  transition: 0.3s ease;
+}
+
+.remained span {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.remained small {
+  font-size: 12px;
+}
+
+.percentage {
+  background-color: var(--fill-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 30px;
+  height: 0;
+  transition: 0.3s ease;
+}
+
+.text {
+  text-align: center;
+  margin: 0 0 5px;
+}
+
+/* ===== Gadway Tech brand theme (2026 rebuild) ===== */
+:root {
+  --gadway-navy: #0b1226;
+  --gadway-surface: #16224a;
+  --gadway-accent: #f472b6;
+  --gadway-text: #eef2ff;
+}
+body {
+  background: linear-gradient(135deg, #0b1226 0%, #16225c 60%, #1e2a63 100%) !important;
+  color: var(--gadway-text);
+}
+h1, h2, h3, h4 { color: var(--gadway-text); }
+a { color: var(--gadway-accent); }
+button, .btn {
+  background-color: var(--gadway-accent) !important;
+  color: #0b1226 !important;
+  border-color: var(--gadway-accent) !important;
+}
+button:hover, .btn:hover { filter: brightness(1.1); }
+input, select, textarea {
+  background-color: rgba(11, 18, 38, .55);
+  color: var(--gadway-text);
+  border-color: var(--gadway-accent);
+}
+input::placeholder, textarea::placeholder { color: #aab6e8; }
+.card, .container, .note, .faq, .panel, .quiz-container, .testimonial-container,
+.movie, .key, .box, .empty, .user-info, .result-container, .settings,
+.bg-white, .content, .screen, .phone, .toast, .tag {
+  background-color: var(--gadway-surface);
+  color: var(--gadway-text);
+}
+.faq.active, .tag.highlight, .cup.full, .circle.active, .progress,
+li.completed, .repo, .choice, .rating.active, .rating:hover {
+  background-color: var(--gadway-accent) !important;
+  color: #0b1226 !important;
+}
+.text-gray-700, .text-gray-900 { color: #c7d0f5 !important; }
+.bg-black { background-color: var(--gadway-accent) !important; color: #0b1226 !important; }
+.split.left::before { background-color: rgba(11, 18, 38, .72) !important; }
+.split.right::before { background-color: rgba(22, 34, 74, .55) !important; }
+.arrow { color: var(--gadway-accent) !important; border-color: var(--gadway-accent) !important; }
+.toggle label { background-color: #2a3870; }
+.toggle input:checked + label { background-color: var(--gadway-accent); }
+::selection { background: var(--gadway-accent); color: #0b1226; }
